@@ -1,0 +1,256 @@
+<!doctype html>
+<!--[if lt IE 7]> <html class="no-js ie6 oldie" lang="fr"> <![endif]-->
+<!--[if IE 7]>    <html class="no-js ie7 oldie" lang="fr"> <![endif]-->
+<!--[if IE 8]>    <html class="no-js ie8 oldie" lang="fr"> <![endif]-->
+<!--[if IE 9]>    <html class="no-js ie9 oldie" lang="fr"> <![endif]-->
+<!--[if gt IE 9]><!-->
+<html class="no-js" lang="fr"> <!--<![endif]-->
+    <head id="head">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta charset="UTF-8">
+        <meta name="robots" content="noindex,nofollow">
+        <meta name="msapplication-TileColor" content="#ffffff">
+        <meta name="theme-color" content="#ffffff">
+        <!--[if IE]>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <![endif]-->
+        <title id="metaTitle">PagesJaunes : Trouvez plus que des coordonnées.</title>
+
+        <style>
+            html {
+                font-size: 10px;
+            }
+
+            body {
+                margin: 0;
+                padding: 0;
+                font-size: 1.4rem;
+                font-family: 'Arial';
+                line-height: 1.3;
+            }
+
+            .metanav {
+                position: relative;
+                width: 100%;
+                height: 7.5rem;
+                background-color: #FFF;
+                box-shadow: 0 2px 2px 0 rgba(27, 40, 54, 0.15);
+            }
+
+            .metanav label {
+                cursor: pointer;
+            }
+
+            .menu {
+                position: relative;
+            }
+
+            .lien-pagesjaunes,
+            .lien-secondaire {
+                display: inline-block;
+                margin-bottom: 0;
+                height: 7.5rem;
+                line-height: 7.5rem;
+                color: #04101B;
+            }
+
+            .visible-phone {
+                display: none;
+            }
+
+            .lien-secondaire {
+                margin-left: 4rem;
+                color: #04101B;
+            }
+
+            a {
+                color: #0078ff;
+                text-decoration: none;
+                cursor: pointer;
+            }
+
+            a:hover {
+                text-decoration: underline;
+            }
+
+            .lien-pagesjaunes:hover,
+            .lien-secondaire:hover {
+                color: #5F6872;
+            }
+
+            .lien-pagesjaunes img {
+                margin: 1.35rem 1.6rem 1.35rem 1.35rem;
+                width: 4.8rem;
+                height: 4.8rem;
+                float: left;
+            }
+
+            .lien-pagesjaunes .icon-pagesjauneslogo {
+                color: #fff;
+            }
+
+            .main-content-container,
+            .footer.container {
+                padding: 0 1rem;
+            }
+
+            .main-content-container {
+                min-height: calc(100vh - 9.8rem - 7.5rem);
+            }
+
+            #footer p,
+            #footer a {
+                padding-top: 4rem;
+                padding-bottom: 4rem;
+                font-size: 1.2rem;
+                margin: 0;
+                color: #5F6872;
+            }
+
+            @media only screen and (min-width: 48em) {
+                .container {
+                    margin: 0 auto;
+                    width: 100%;
+                }
+
+                #footer {
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                }
+            }
+
+            @media only screen and (max-width: 47.938em) {
+                .visible-phone {
+                    display: block;
+                }
+
+                .hidden-phone {
+                    display: none;
+                }
+
+                img {
+                    max-width: 100%;
+                }
+
+                .metanav {
+                    height: 6rem;
+                    z-index: 1;
+                }
+
+                .lien-pagesjaunes {
+                    height: 6rem;
+                    line-height: 6rem;
+                }
+
+                .lien-pagesjaunes img {
+                    margin: 0.8rem 1.6rem 0.8rem 0.8rem;
+                    width: 4.4rem;
+                    height: 4.4rem;
+                }
+
+                .lien-secondaire {
+                    display: none;
+                    margin: 0;
+                    width: 100%;
+                    height: 4.9rem;
+                    padding: 0 1.6rem;
+                    line-height: 4.8rem;
+                    background-color: #333;
+                }
+
+                .burger {
+                    position: absolute;
+                    top: 0;
+                    right: 0;
+                    padding: 2.4rem 1.8rem;
+                    font-size: 1.1rem;
+                    text-transform: uppercase;
+                    color: #999;
+                }
+
+                input#open-burger:checked~.burger {
+                    background-color: #333;
+                }
+
+                input#open-burger:checked~.lien-secondaire {
+                    display: block;
+                }
+
+                h1,
+                .h1 {
+                    margin-bottom: 1.6rem;
+                    font-size: 2.4rem;
+                    font-weight: bold;
+                }
+
+                p {
+                    margin-bottom: 0.8rem;
+                    font-size: 1.4rem;
+                }
+            }
+
+            @media only screen and (min-width: 61.25em) {
+                .container {
+                    width: 100rem;
+                }
+
+                .lien-pagesjaunes img {
+                    margin: 1.35rem 1.6rem 1.35rem 0;
+                }
+            }
+        </style>
+
+        <link rel="icon" type="image/x-icon" href="https://www.pagesjaunes.fr/favicon.ico" />
+    </head>
+
+    <body class="is_desktop page-temporaire homepage pagesjaunes noscroll">
+
+        <header id="metanav" class="metanav">
+            <div class="container">
+                <div class="menu">
+                    <a href="https://www.pagesjaunes.fr/" class="lien-pagesjaunes">
+                        <img class="logo" alt="imgLogoPagesJaunes"
+                            src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTM5IiBoZWlnaHQ9IjEzNSIgdmlld0JveD0iMCAwIDEzOSAxMzUiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxwYXRoIGQ9Ik0xMzUuNTcxIDBIMi45MTVDMS4zMDUgMCAwIDEuMzA1IDAgMi45MTVWMTMxLjg0M0MwIDEzMy40NTMgMS4zMDUgMTM0Ljc1OCAyLjkxNSAxMzQuNzU4SDEzNS41NzFDMTM3LjE4MSAxMzQuNzU4IDEzOC40ODYgMTMzLjQ1MyAxMzguNDg2IDEzMS44NDNWMi45MTVDMTM4LjQ4NiAxLjMwNSAxMzcuMTgxIDAgMTM1LjU3MSAwWiIgZmlsbD0iI0ZGREUwNyIvPgo8cGF0aCBkPSJNOTYuMjAyOSA2Ni41ODU5TDk1LjgyNTkgNDEuNTg4OUgxMDguNzMzVjY3LjEzNzlDMTA4LjczMyA4Ni45MDM5IDkyLjI4NjkgMTA1LjY3NiA2OS4yNzU5IDEwNS42NzZDNTAuNzg2OSAxMDUuNjc2IDM0LjUzOTkgOTIuMDMzOSAzMS4xOTk5IDczLjU5MDlINDQuMDQwOUM0Ny4xOTA5IDg1LjEyMTkgNTcuNjc4OSA5My4xNDc5IDY5LjY1MTkgOTMuMTQ3OUM4NC4yOTE5IDkzLjE0NzkgOTYuMjAyOSA4MS4yMzc5IDk2LjIwMjkgNjYuNTg1OVpNMzYuODA3OSA0MC4zMzU5QzMyLjkxMTkgNDAuMzM1OSAyOS43NTI5IDQzLjUwNjkgMjkuNzUyOSA0Ny40MTg5QzI5Ljc1MjkgNTEuMzMwOSAzMi45MTE5IDU0LjUwMTkgMzYuODA3OSA1NC41MDE5QzQxLjA1NDkgNTQuNTAxOSA0My44NjI5IDUwLjc5MTkgNDMuODYyOSA0Ny40MTg5QzQzLjg2MjkgNDMuMzQwOSA0MC44NDA5IDQwLjMzNTkgMzYuODA3OSA0MC4zMzU5WiIgZmlsbD0iYmxhY2siLz4KPC9zdmc+Cg=="
+                            width="48" height="48" />
+                        PagesJaunes
+                    </a>
+                    <input id="open-burger" type="checkbox" hidden="">
+                    <label for="open-burger" class="visible-phone burger">Menu</label>
+                    <a href="https://www.pagesjaunes.fr/pagesblanches" class="lien-secondaire">
+                        Pages Blanches
+                    </a>
+                    <a href="https://www.pagesjaunes.fr/annuaireinverse" class="lien-secondaire">
+                        Annuaire Inversé
+                    </a>
+                    <a href="https://inscription.pagesjaunes.fr/?utm_source=PJ&amp;utm_medium=LP&amp;utm_campaign=LP_inscription_PJ&amp;utm_content=header "
+                        class="lien-secondaire">
+                        Se référencer
+                    </a>
+                </div>
+            </div>
+        </header>
+
+        <section class="main-content-container container clearfix">
+            <img width="1" height="0" style="display:none" src="/stat/pageal?v=1.0&amp;p1=NEWPJ&amp;p2=&amp;p3=&amp;p4=&amp;p5=&amp;" alt="" />
+            <img width="1" height="1" src="https://at.pagesjaunes.fr/wa.pj?s=483323&amp;s2=_xtn2&amp;p=REPONSE_PRO::erreur_technique&amp;" alt="" />
+
+            <div class="no-response">
+                <h1 class="error-name">Problème technique</h1>
+
+                <p>Nous sommes désolés, nous rencontrons un problème technique.</p>
+                <p>Nos équipes sont mobilisées et font le nécessaire pour le résoudre.</p>
+                <p>Merci de votre compréhension.</p>
+            </div>
+        </section>
+
+        <footer id="footer" class="container footer" role="contentinfo">
+            <p>PagesJaunes est une marque de SoLocal Group</p>
+            <div class="footer-groupe-solocal hidden-phone">
+                <a href="https://solocal.com/rejoignez-nous" title="Recrutement nouvelle fenêtre">Recrutement</a>
+                |
+                <a href="https://solocal.com/charte" class="charte" title="Charte du groupe nouvelle fenêtre">Charte du  groupe</a>
+            </div>
+        </footer>
+    </body>
+</html>

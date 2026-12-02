@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<changes><content id="liste-contributions"><![CDATA[
+
+    <script
+        data-pjreplace='{
+          "url": "/pros/csrf-generation-tokens",
+          "method": "POST",
+          "token_id": "btn-review-likes",
+          "needle": "__TOKEN_REVIEW_LIKE__",
+          "haystack_selector": ".btn-review-likes",
+          "haystack_attr": "data-pjajax"
+      }'>
+</script>
+
+
+]]></content><update id="choice_note_globale"><![CDATA[]]></update><content id="avis_tri"><![CDATA[
+
+    <option value="note_globale" id="choice_note_globale" >
+        Note
+    </option>
+    <option value="date_publication" id="choice_date_publication" selected>
+        Date de publication
+    </option>
+    <option value="date_experience" id="choice_date_experience" >
+        Date d&#039;expérience
+    </option>
+]]></content><update id="bouton-plus-contributions"><![CDATA[]]></update><append id="contributions"><![CDATA[
+
+<a  id="bouton-plus-contributions" data-pjajax='{"url":"/pros/ajax/plus_contributions/58129129?offset=20&limit=10&tri=date_publication&qualiteAsa=NOPE"}' class="btn btn_tertiary btn_full_mob  link-pagination link-collapse pj-lb pj-link" href="#" data-pjlb='{"url":"amF2YXNjcmlwdDo=","ucod":"b64u8"}' data-pjstats='{"idTag":"AVIS-LISTE-PLUS","genreBloc":"6","pjscript":"pa.sendEvent(&#039;click.action&#039;,{&#039;click_chapter1&#039;:&#039;AVIS&#039;,&#039;click&#039;:&#039;VOIR_AVIS&#039;,id_tag:&#039;{%nom}&#039;,site_level2:xtn2,page:page.page});","pos":"0"}'>
+    <span class="value">Charger plus d&#039;avis (17/37)</span>
+</a>
+]]></append></changes>

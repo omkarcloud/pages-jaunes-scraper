@@ -1,0 +1,11 @@
+services:
+  pages-jaunes-scraper:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+      # Pages Jaunes refuses many connections: set a residential proxy
+      # (French addresses pass best). Unset, requests go out from your own connection.
+      # - PAGES_JAUNES_PROXY=http://user:pass@host:port
